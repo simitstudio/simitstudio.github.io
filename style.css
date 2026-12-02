@@ -1,13 +1,18 @@
+/* Simit Studio "A: Sade Simit" theme: gold #C98A3D, cream #FBF3E4, coffee #3B2A1E, tea red #B23A2E.
+   Fonts: Nunito (headings) and Inter (text) when installed; otherwise the system font. No web font is loaded from other sites. */
 :root {
-  --bg: #0b1220; --panel: #151b2e; --line: #262d47; --text: #e7eaf3; --dim: #9aa3b8;
-  --accent: #7c6cff; --accent-2: #4c3fd9; --ok: #4ade80;
+  --bg: #1b140f; --panel: #261c15; --line: #3b2d22; --text: #fbf3e4; --dim: #c9b8a3;
+  --accent: #e3a95e; --accent-2: #c98a3d; --red: #d0604f; --ok: #4ade80;
+  --head: "Nunito", ui-rounded, "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  --body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 @media (prefers-color-scheme: light) {
-  :root { --bg: #f7f7fb; --panel: #ffffff; --line: #e3e5ef; --text: #161a2b; --dim: #5b6378; }
+  :root { --bg: #fbf3e4; --panel: #fffaf2; --line: #ecdcc4; --text: #3b2a1e; --dim: #6f5c4b; --accent: #8f5a1c; --accent-2: #c98a3d; --red: #b23a2e; }
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; background: var(--bg); color: var(--text); }
-body { font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+body { font: 17px/1.6 var(--body); }
+h1, h2, h3, header a.brand, .button { font-family: var(--head); }
 a { color: var(--accent); }
 main, header, footer { max-width: 920px; margin: 0 auto; padding: 0 20px; }
 header { display: flex; align-items: center; gap: 12px; padding-top: 22px; }
@@ -16,11 +21,11 @@ header img { width: 36px; height: 36px; border-radius: 9px; }
 header nav { margin-left: auto; display: flex; gap: 18px; font-size: 15px; }
 header nav a { color: var(--dim); text-decoration: none; }
 .hero { text-align: center; padding: 56px 0 28px; }
-.hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 18px 48px rgba(76, 63, 217, .35); }
+.hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 18px 48px rgba(201, 138, 61, .35); }
 .hero h1 { font-size: clamp(32px, 6vw, 50px); line-height: 1.1; margin: 22px 0 10px; letter-spacing: -.02em; }
 .hero p { color: var(--dim); font-size: 19px; max-width: 620px; margin: 0 auto; }
 .buttons { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 28px 0 8px; }
-.button { display: inline-block; padding: 13px 22px; border-radius: 12px; background: var(--accent-2); color: #fff; text-decoration: none; font-weight: 600; }
+.button { display: inline-block; padding: 13px 22px; border-radius: 12px; background: var(--accent-2); color: #2b1e14; text-decoration: none; font-weight: 600; }
 .button.soft { background: var(--panel); color: var(--text); border: 1px solid var(--line); }
 .note { color: var(--dim); font-size: 14px; text-align: center; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 36px 0; }
@@ -52,7 +57,7 @@ a.card.app { display: flex; gap: 16px; align-items: center; color: var(--text); 
 a.card.app:hover { border-color: var(--accent); }
 a.card.app img { width: 64px; height: 64px; border-radius: 15px; flex: none; }
 
-/* Studio pages: Simit Studio colours (gold, cream, brown) */
+/* Studio home page: same colours as :root, kept for the class hook */
 html.studio { --bg: #1b140f; --panel: #261c15; --line: #3b2d22; --text: #fbf3e4; --dim: #c9b8a3; --accent: #e3a95e; --accent-2: #c98a3d; }
 @media (prefers-color-scheme: light) {
   html.studio { --bg: #fbf3e4; --panel: #fffaf2; --line: #ecdcc4; --text: #3b2a1e; --dim: #6f5c4b; --accent: #8f5a1c; }
