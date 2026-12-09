@@ -65,3 +65,12 @@ html.studio { --bg: #1b140f; --panel: #261c15; --line: #3b2d22; --text: #fbf3e4;
 .studio .button { color: #2b1e14; }
 .studio header a.brand { font-size: 21px; letter-spacing: -.01em; }
 .studio .hero { padding-top: 72px; }
+
+/* Social links in the footer */
+footer .social { margin: 0 0 8px; }
+
+/* Press kit */
+.press-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 18px 0; }
+.press-shots a { display: block; }
+.press-shots img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); }
+.press-logo { display: block; width: 100%; max-width: 600px; height: auto; border-radius: 14px; border: 1px solid var(--line); margin: 18px 0 8px; }
